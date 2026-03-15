@@ -1,0 +1,30 @@
+name: CompanySystem
+version: 1.0.0
+main: com.companysystem.CompanySystem
+author: CompanySystem
+description: Advanced player company system with employees, roles, and automated payroll
+api-version: 1.21
+softdepend:
+  - Vault
+
+commands:
+  company:
+    description: Main company command
+    usage: /<command> [args]
+    permission: companysystem.create
+  companyadmin:
+    description: Admin company commands
+    usage: /<command> [args]
+    permission: companysystem.admin
+  ipay:
+    description: Pay for invoice in hand
+    usage: /<command>
+    permission: companysystem.create
+
+permissions:
+  companysystem.create:
+    description: Allow creating companies
+    default: true
+  companysystem.admin:
+    description: Admin access to company system
+    default: op

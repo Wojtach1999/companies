@@ -1,0 +1,93 @@
+# CompanySystem Configuration
+
+# Company settings
+company:
+  # Minimum length of company name
+  min-name-length: 3
+  # Maximum length of company name
+  max-name-length: 20
+
+# Cost to create a company
+create-cost: 1000.0
+
+# Payroll settings
+payroll:
+  # Interval in ticks (20 ticks = 1 second, 6000 ticks = 5 minutes)
+  interval-ticks: 6000
+  # Enable/disable automatic payroll
+  enabled: true
+  # Payday times - format HH:MM (24-hour), multiple times allowed
+  # payroll will run at these times every day
+  payday-times:
+    - "00:00"
+    - "12:00"
+    - "18:00"
+  # Use fixed times instead of interval
+  use-fixed-times: false
+
+# Messages configuration
+messages:
+  prefix: "&8[&bCompany&8] "
+  no-permission: "&cYou don't have permission!"
+  player-not-found: "&cPlayer not found!"
+  must-be-player: "&cThis command must be run as a player!"
+  not-company-owner: "&cYou are not the owner of a company!"
+  not-in-company: "&cYou are not in a company!"
+  already-in-company: "&cYou are already in a company!"
+  company-not-found: "&cCompany not found!"
+  company-name-exists: "&cA company with this name already exists!"
+  company-name-invalid: "&cInvalid company name!"
+  company-created: "&aCompany created successfully!"
+  company-deleted: "&aCompany deleted successfully!"
+  company-info: "&aCompany Info:"
+  employees-list: "&aEmployees:"
+  roles-list: "&aRoles:"
+  invite-sent: "&aInvite sent to %player%"
+  invite-received: "&aYou received an invite from %company%"
+  invite-accepted: "&aYou accepted the invite!"
+  invite-declined: "&cYou declined the invite!"
+  no-invites: "&cYou have no pending invites!"
+  left-company: "&aYou left the company!"
+  role-created: "&aRole created successfully!"
+  role-deleted: "&aRole deleted successfully!"
+  role-renamed: "&aRole renamed successfully!"
+  role-salary-updated: "&aRole salary updated!"
+  deposit-success: "&aDeposited %amount% to company!"
+  withdraw-success: "&aWithdrawn %amount% from company!"
+  insufficient-funds: "&cInsufficient funds!"
+  company-insufficient-funds: "&cCompany has insufficient funds for payroll!"
+  payroll-received: "&aYou received your salary: %amount%"
+  not-owner: "&cOnly the owner can do this!"
+  employee-not-found: "&cEmployee not found!"
+  role-not-found: "&cRole not found!"
+  role-already-exists: "&cRole already exists!"
+  role-assigned: "&aRole assigned to %player%"
+  employee-hired: "&a%player% joined your company!"
+  employee-fired: "&c%player% was fired from your company!"
+  employee-left: "&c%player% left your company!"
+  cannot-fire-owner: "&cYou cannot fire yourself!"
+  invalid-amount: "&cInvalid amount!"
+  config-reloaded: "&aConfiguration reloaded!"
+
+# Logging
+logging:
+  # Log financial transactions
+  log-transactions: true
+  # Log payroll operations
+  log-payroll: true
+
+# Invoice settings
+invoice:
+  # Title of the book item
+  title: "&b&lINVOICE"
+  # Text when unpaid
+  unpaid-text: "&cUnpaid"
+  # Text after payment (%player% = player name)
+  paid-text: "&aPaid by: %player%"
+  # Lore lines on the book
+  lore:
+    - "&7Price: &c%amount%"
+    - "&7Description: &f%description%"
+    - "&7Company: &b%company%"
+    - ""
+    - "&7Right click to pay"
